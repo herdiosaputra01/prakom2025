@@ -39,7 +39,7 @@
 
 <div class="container my-5">
     <div class="row justify-content-center">
-        <div class="col-lg-8">
+        <div class="col-lg-10">
             <div class="card shadow-lg rounded-4">
                 <div class="card-header text-center py-3">
                     <h3 class="mb-0"><i class="fa-solid fa-hospital-user me-2"></i>Data Poli</h3>

@@ -39,7 +39,7 @@ $nama = $row["Nama_Poli"];
 
 <div class="container">
     <div class="row mt-5">
-        <div class="col-10 m-auto">
+        <div class="col-8 m-auto">
             <div class="card rounded-3">
                 <div class="card-header text-center">
                     <h3 class="mb-0"><i class="fa-solid fa-hospital-user me-2"></i>Edit Data Poli</h3>

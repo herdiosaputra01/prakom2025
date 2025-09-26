@@ -42,7 +42,7 @@
 
 <div class="container my-5">
     <div class="row justify-content-center">
-        <div class="col-lg-11">
+        <div class="col-lg-12">
             <div class="card shadow-lg rounded-4">
                 <div class="card-header text-center py-3">
                     <h3 class="mb-0"><i class="fa-solid fa-stethoscope me-2"></i>Data Berobat</h3>
